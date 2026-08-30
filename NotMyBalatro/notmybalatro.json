@@ -1,0 +1,18 @@
+{
+  "id": "notmybalatro",
+  "name": "Not My Balatro",
+  "author": [
+    "Anonymous"
+  ],
+  "description": "The Not My Balatro Mod which adds new content to Balatro.",
+  "prefix": "notmybal",
+  "main_file": "main.lua",
+  "version": "1.0.0",
+  "priority": 0,
+  "badge_colour": "41BFB1",
+  "badge_text_colour": "FFFFFF",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0827c)",
+    "Amulet (>=3.5.4)"
+  ]
+}
